@@ -1,26 +1,28 @@
 //! The functions: what they ask the source for, and their columns.
 
 use dbdcx::Error;
+use dbdcx::arrow_array::Array;
+use dbdcx::arrow_array::cast::AsArray;
+use dbdcx::arrow_array::types::Date64Type;
 use dbdcx::functions::Metadata;
 
 use crate::http::Url;
 use crate::json::{PAGE_SIZE, Source};
-use crate::time;
 use crate::value::{Column, Type};
+
+/// A date as `YYYY-MM-DD`; None if it is NULL.
+fn date(call: &Metadata, position: usize) -> Result<Option<String>, Error> {
+    let argument = call.constant_argument(position)?;
+    if argument.is_null(0) {
+        return Ok(None);
+    }
+    let date = argument.as_primitive::<Date64Type>().value_as_date(0);
+    Ok(Some(date.ok_or("the date is out of range")?.to_string()))
+}
 
 /// The entities of a type. Their number is that of a page, and the pages add where they begin.
 fn entities(name: &str) -> Url {
     Url::new(format!("https://api.abgeordnetenwatch.de/api/v2/{name}")).with("range_end", PAGE_SIZE)
-}
-
-fn since(call: &Metadata) -> Result<Option<String>, Error> {
-    let since = call.optional_string_argument(0)?;
-    match since {
-        Some(date) if date.len() != 10 || time::date(&date).is_none() => Err(Error::new(format!(
-            "since must be a date like 2026-01-01, not '{date}'"
-        ))),
-        since => Ok(since),
-    }
 }
 
 /// Legislatures and elections of the parliaments
@@ -173,6 +175,6 @@ impl Source for Sidejobs {
     ];
 
     fn url(call: &Metadata) -> Result<Url, Error> {
-        Ok(entities("sidejobs").with_optional("data_change_date[gte]", since(call)?))
+        Ok(entities("sidejobs").with_optional("data_change_date[gte]", date(call, 0)?))
     }
 }

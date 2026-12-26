@@ -165,7 +165,7 @@ SELECT * FROM abgeordnetenwatch_sidejobs('2026-01-01') LIMIT 10
 
 | Argument | Type | Default | |
 | --- | --- | --- | --- |
-| `since` | varchar |  | only those that changed on this date or later, e.g. 2026-01-01 |
+| `since` | date |  | only those that changed on this date or later, e.g. 2026-01-01 |
 
 | Column | Type | |
 | --- | --- | --- |

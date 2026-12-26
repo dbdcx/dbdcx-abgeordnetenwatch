@@ -53,7 +53,7 @@ functions:
     description: "Side jobs of members, with their income."
     parameters:
       - name: since
-        type: varchar
+        type: date
         optional: true
 
 examples:

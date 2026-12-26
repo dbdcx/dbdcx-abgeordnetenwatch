@@ -367,5 +367,4 @@ fn too_many_requests_are_explained() {
         "{message}"
     );
     assert_eq!(source.requests.borrow().len(), 1);
-    assert!(error("abgeordnetenwatch_sidejobs", [text("May")], &source).contains("not 'May'"));
 }
