@@ -21,6 +21,7 @@ functions:
       - name: period
         type: bigint
         optional: true
+        description: The id of the legislature, from abgeordnetenwatch_periods. Without it, the votes of all.
 
   - name: abgeordnetenwatch_votes
     kind: table
@@ -28,6 +29,7 @@ functions:
     parameters:
       - name: poll
         type: bigint
+        description: The id of the roll call vote, from abgeordnetenwatch_polls.
 
   - name: abgeordnetenwatch_mandates
     kind: table
@@ -36,6 +38,9 @@ functions:
       - name: period
         type: bigint
         optional: true
+        description: >
+          The id of the legislature or the election, from abgeordnetenwatch_periods. Without it, the current mandates
+          of all parliaments.
 
   - name: abgeordnetenwatch_politicians
     kind: table
@@ -44,9 +49,11 @@ functions:
       - name: party
         type: bigint
         optional: true
+        description: The id of the party, the party_id of other rows, e.g. 1 for the SPD. Without it, all parties.
       - name: last_name
         type: varchar
         optional: true
+        description: The last name, or a part of it. Without it, all names.
 
   - name: abgeordnetenwatch_sidejobs
     kind: table
@@ -55,6 +62,7 @@ functions:
       - name: since
         type: date
         optional: true
+        description: Only the side jobs that changed on this date or later, e.g. 2026-01-01. Without it, all.
 
 examples:
   - title: "Legislatures and elections of the parliaments"
