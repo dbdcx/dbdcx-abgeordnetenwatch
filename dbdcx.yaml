@@ -2,7 +2,7 @@ name: abgeordnetenwatch
 title: "abgeordnetenwatch.de: German Parliaments"
 description: >
   The members of the German parliaments, how they voted, and their side jobs, from abgeordnetenwatch.de.
-version: 0.0.1
+version: 0.0.2
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
