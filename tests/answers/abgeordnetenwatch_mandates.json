@@ -1,0 +1,128 @@
+{
+ "data": [
+  {
+   "id": 72431,
+   "entity_type": "candidacy_mandate",
+   "label": "Ingo Tebje (Bremen 2023 - 2027)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/72431",
+   "id_external_administration": null,
+   "id_external_administration_description": null,
+   "type": "mandate",
+   "parliament_period": {
+    "id": 146,
+    "entity_type": "parliament_period",
+    "label": "Bremen 2023 - 2027",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/parliament-periods/146",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bremen"
+   },
+   "politician": {
+    "id": 166058,
+    "entity_type": "politician",
+    "label": "Ingo Tebje",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/politicians/166058",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/profile/ingo-tebje"
+   },
+   "start_date": "2026-12-07",
+   "end_date": null,
+   "info": "Ingo Tebje ist für Maja Tegeler in die Bremische Bürgerschaft nachgerückt.",
+   "electoral_data": {
+    "id": 73306,
+    "entity_type": "electoral_data",
+    "label": "Ingo Tebje (Bremen 2023 - 2027)",
+    "electoral_list": {
+     "id": 550,
+     "entity_type": "electoral_list",
+     "label": "Wahlbereich Bremen (Bremen 2023 - 2027)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/electoral-lists/550"
+    },
+    "list_position": 8,
+    "constituency": {
+     "id": 12286,
+     "entity_type": "constituency",
+     "label": "1 - Bremen (Bremen 2023 - 2027)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/constituencies/12286"
+    },
+    "constituency_result": null,
+    "constituency_result_count": null,
+    "mandate_won": "moved_up"
+   },
+   "fraction_membership": [
+    {
+     "id": 14335,
+     "entity_type": "fraction_membership",
+     "label": "Die Linke seit 07.12.2026",
+     "fraction": {
+      "id": 366,
+      "entity_type": "fraction",
+      "label": "Die Linke (Bremen 2023 - 2027)",
+      "api_url": "https://api.abgeordnetenwatch.de/api/v2/fractions/366"
+     },
+     "valid_from": "2026-12-07",
+     "valid_until": null
+    }
+   ]
+  },
+  {
+   "id": 72430,
+   "entity_type": "candidacy_mandate",
+   "label": "Michel-Friedrich Schiefler (Mecklenburg-Vorpommern 2026 - 2031)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/72430",
+   "id_external_administration": null,
+   "id_external_administration_description": null,
+   "type": "mandate",
+   "parliament_period": {
+    "id": 177,
+    "entity_type": "parliament_period",
+    "label": "Mecklenburg-Vorpommern 2026 - 2031",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/parliament-periods/177",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/mecklenburg-vorpommern"
+   },
+   "politician": {
+    "id": 177024,
+    "entity_type": "politician",
+    "label": "Michel-Friedrich Schiefler",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/politicians/177024",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/profile/michel-friedrich-schiefler"
+   },
+   "start_date": "2026-12-03",
+   "end_date": null,
+   "info": "Michel-Friedrich Schiefler ist am 03.12.2026 für Bettina Martin in den Landtag von Mecklenburg-Vorpommern nachgerückt.",
+   "electoral_data": {
+    "id": 73305,
+    "entity_type": "electoral_data",
+    "label": "Michel-Friedrich Schiefler (Mecklenburg-Vorpommern 2026 - 2031)",
+    "electoral_list": {
+     "id": 900,
+     "entity_type": "electoral_list",
+     "label": "Landesliste SPD (Mecklenburg-Vorpommern 2026 - 2031)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/electoral-lists/900"
+    },
+    "list_position": 28,
+    "constituency": {
+     "id": 14715,
+     "entity_type": "constituency",
+     "label": "23 - Vorpommern-Rügen I (Mecklenburg-Vorpommern 2026 - 2031)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/constituencies/14715"
+    },
+    "constituency_result": 35.3,
+    "constituency_result_count": null,
+    "mandate_won": "moved_up"
+   },
+   "fraction_membership": [
+    {
+     "id": 14334,
+     "entity_type": "fraction_membership",
+     "label": "SPD seit 03.12.2026",
+     "fraction": {
+      "id": 455,
+      "entity_type": "fraction",
+      "label": "SPD (Mecklenburg-Vorpommern 2026 - 2031)",
+      "api_url": "https://api.abgeordnetenwatch.de/api/v2/fractions/455"
+     },
+     "valid_from": "2026-12-03",
+     "valid_until": null
+    }
+   ]
+  }
+ ]
+}

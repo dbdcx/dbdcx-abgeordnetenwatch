@@ -1,0 +1,106 @@
+{
+ "data": [
+  {
+   "id": 6846,
+   "entity_type": "node",
+   "label": "Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/polls/6846",
+   "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag/21/abstimmungen/gesetzliche-rentenversicherung-fuer-bundestagsabgeordnete-antrag-gruene",
+   "field_accepted": false,
+   "field_committees": null,
+   "field_intro": "<p><span>Auch die </span><a class=\"link-committees\" href=\"https://www.abgeordnet",
+   "field_legislature": {
+    "id": 161,
+    "entity_type": "parliament_period",
+    "label": "Bundestag 2025 - 2029",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/parliament-periods/161",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag"
+   },
+   "field_poll_date": "2026-12-18",
+   "field_related_links": [
+    {
+     "uri": "entity:node/4907",
+     "title": "Namentliche Abstimmungen: ABC der wichtigsten Begriffe"
+    }
+   ],
+   "field_topics": [
+    {
+     "id": 2,
+     "entity_type": "taxonomy_term",
+     "label": "Arbeit und Beschäftigung",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/2",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/arbeit-und-beschaeftigung"
+    },
+    {
+     "id": 16,
+     "entity_type": "taxonomy_term",
+     "label": "Gesellschaftspolitik, soziale Gruppen",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/16",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/gesellschaftspolitik-soziale-gruppen"
+    },
+    {
+     "id": 22,
+     "entity_type": "taxonomy_term",
+     "label": "Öffentliche Finanzen, Steuern und Abgaben",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/22",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/oeffentliche-finanzen-steuern-und-abgaben"
+    }
+   ]
+  },
+  {
+   "id": 6845,
+   "entity_type": "node",
+   "label": "Ablehnung eines Antrags der Linken zur Altersversorgung von Abgeordneten (Beschlussempfehlung)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/polls/6845",
+   "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag/21/abstimmungen/ablehnung-eines-antrags-der-linken-zur-altersversorgung-von-abgeordneten-beschlussempfehlung",
+   "field_accepted": true,
+   "field_committees": [
+    {
+     "id": 6081,
+     "entity_type": "node",
+     "label": "Ausschuss für Arbeit und Soziales",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/committees/6081",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag/21/ausschuesse/ausschuss-fuer-arbeit-und-soziales"
+    }
+   ],
+   "field_intro": "<p>Der Bundestag hat über <a class=\"link-read-more\" href=\"https://www.bundestag.",
+   "field_legislature": {
+    "id": 161,
+    "entity_type": "parliament_period",
+    "label": "Bundestag 2025 - 2029",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/parliament-periods/161",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag"
+   },
+   "field_poll_date": "2026-12-18",
+   "field_related_links": [
+    {
+     "uri": "entity:node/4907",
+     "title": "Namentliche Abstimmungen: ABC der wichtigsten Begriffe"
+    }
+   ],
+   "field_topics": [
+    {
+     "id": 2,
+     "entity_type": "taxonomy_term",
+     "label": "Arbeit und Beschäftigung",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/2",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/arbeit-und-beschaeftigung"
+    },
+    {
+     "id": 16,
+     "entity_type": "taxonomy_term",
+     "label": "Gesellschaftspolitik, soziale Gruppen",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/16",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/gesellschaftspolitik-soziale-gruppen"
+    },
+    {
+     "id": 22,
+     "entity_type": "taxonomy_term",
+     "label": "Öffentliche Finanzen, Steuern und Abgaben",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/22",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/oeffentliche-finanzen-steuern-und-abgaben"
+    }
+   ]
+  }
+ ]
+}

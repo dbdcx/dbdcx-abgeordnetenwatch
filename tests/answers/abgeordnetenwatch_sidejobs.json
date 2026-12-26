@@ -1,0 +1,104 @@
+{
+ "data": [
+  {
+   "id": 21779,
+   "entity_type": "sidejob",
+   "label": "Mitglied des Aufsichtsrates",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/sidejobs/21779",
+   "job_title_extra": "Einkommen im Jahr 2026",
+   "mandates": [
+    {
+     "id": 68963,
+     "entity_type": "candidacy_mandate",
+     "label": "Maja Wallstein (Bundestag 2025 - 2029)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/68963"
+    }
+   ],
+   "category": "29228",
+   "income_level": null,
+   "income": 1000,
+   "interval": null,
+   "data_change_date": "2026-12-22",
+   "sidejob_organization": {
+    "id": 2027,
+    "entity_type": "sidejob_organization",
+    "label": "Lausitz Energie Bergbau AG",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/sidejob-organizations/2027"
+   },
+   "additional_information": "<p>Brutto; zuzüglich Summe unregelmäßiger Zahlungen 2026</p>",
+   "created": 1797937438,
+   "field_city": {
+    "id": 714,
+    "entity_type": "taxonomy_term",
+    "label": "Cottbus",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/cities/714"
+   },
+   "field_country": {
+    "id": 61,
+    "entity_type": "taxonomy_term",
+    "label": "Deutschland",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/countries/61"
+   },
+   "field_topics": [
+    {
+     "id": 20,
+     "entity_type": "taxonomy_term",
+     "label": "Energie",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/20",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/energie"
+    }
+   ],
+   "income_total": null
+  },
+  {
+   "id": 21778,
+   "entity_type": "sidejob",
+   "label": "Mitglied des Stadtrates",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/sidejobs/21778",
+   "job_title_extra": "Einkommen ab 01.10.2026",
+   "mandates": [
+    {
+     "id": 68920,
+     "entity_type": "candidacy_mandate",
+     "label": "Stephan Stracke (Bundestag 2025 - 2029)",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/68920"
+    }
+   ],
+   "category": "29229",
+   "income_level": null,
+   "income": 523,
+   "interval": "1",
+   "data_change_date": "2026-12-22",
+   "sidejob_organization": {
+    "id": 547,
+    "entity_type": "sidejob_organization",
+    "label": "Stadt Kaufbeuren",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/sidejob-organizations/547"
+   },
+   "additional_information": "<p>Brutto</p>",
+   "created": 1797937163,
+   "field_city": {
+    "id": 1105,
+    "entity_type": "taxonomy_term",
+    "label": "Kaufbeuren",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/cities/1105"
+   },
+   "field_country": {
+    "id": 61,
+    "entity_type": "taxonomy_term",
+    "label": "Deutschland",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/countries/61"
+   },
+   "field_topics": [
+    {
+     "id": 24,
+     "entity_type": "taxonomy_term",
+     "label": "Staat und Verwaltung",
+     "api_url": "https://api.abgeordnetenwatch.de/api/v2/topics/24",
+     "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/themen-dip21/staat-und-verwaltung"
+    }
+   ],
+   "income_total": null
+  }
+ ]
+}

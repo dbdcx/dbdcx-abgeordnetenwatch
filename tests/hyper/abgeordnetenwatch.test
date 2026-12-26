@@ -1,0 +1,30 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_periods() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_polls(161) LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_votes(6846) LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_mandates(161) LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_politicians(last_name => 'Merz') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM abgeordnetenwatch_sidejobs('2026-01-01') LIMIT 0)
+----
+0

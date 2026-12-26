@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "id": 700487,
+   "entity_type": "vote",
+   "label": "Felix Winter - Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/votes/700487",
+   "mandate": {
+    "id": 72158,
+    "entity_type": "candidacy_mandate",
+    "label": "Felix Winter (Bundestag 2025 - 2029)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/72158"
+   },
+   "poll": {
+    "id": 6846,
+    "entity_type": "node",
+    "label": "Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/polls/6846",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag/21/abstimmungen/gesetzliche-rentenversicherung-fuer-bundestagsabgeordnete-antrag-gruene"
+   },
+   "vote": "yes",
+   "reason_no_show": null,
+   "reason_no_show_other": null,
+   "fraction": {
+    "id": 420,
+    "entity_type": "fraction",
+    "label": "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/fractions/420"
+   }
+  },
+  {
+   "id": 700486,
+   "entity_type": "vote",
+   "label": "Katrin Zschau - Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)",
+   "api_url": "https://api.abgeordnetenwatch.de/api/v2/votes/700486",
+   "mandate": {
+    "id": 70826,
+    "entity_type": "candidacy_mandate",
+    "label": "Katrin Zschau (Bundestag 2025 - 2029)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/candidacies-mandates/70826"
+   },
+   "poll": {
+    "id": 6846,
+    "entity_type": "node",
+    "label": "Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/polls/6846",
+    "abgeordnetenwatch_url": "https://api.abgeordnetenwatch.de/bundestag/21/abstimmungen/gesetzliche-rentenversicherung-fuer-bundestagsabgeordnete-antrag-gruene"
+   },
+   "vote": "no",
+   "reason_no_show": null,
+   "reason_no_show_other": null,
+   "fraction": {
+    "id": 425,
+    "entity_type": "fraction",
+    "label": "SPD (Bundestag 2025 - 2029)",
+    "api_url": "https://api.abgeordnetenwatch.de/api/v2/fractions/425"
+   }
+  }
+ ]
+}
